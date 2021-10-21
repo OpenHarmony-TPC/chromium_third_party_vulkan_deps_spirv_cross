@@ -70,7 +70,7 @@ kernel void main0(constant Params& _18 [[buffer(1)]], acceleration_structure<ins
     bool res = _63;
     q2[0].abort();
     q.commit_bounding_box_intersection(_18.thit);
-    _14.commit_triangle_intersection();
+    q2[1].commit_triangle_intersection();
     float _71 = q.get_ray_min_distance();
     float fval = _71;
     float3 _74 = q.get_world_space_ray_origin();
