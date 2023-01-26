@@ -11,9 +11,13 @@
 
 void main()
 {
-    uvec2 a = clockRealtime2x32EXT();
-    uint64_t b = clockRealtimeEXT();
-    uvec2 c = clock2x32ARB();
-    uint64_t d = clockARB();
+    uvec2 _11 = clockRealtime2x32EXT();
+    uvec2 a = _11;
+    uint64_t _15 = clockRealtimeEXT();
+    uint64_t b = _15;
+    uvec2 _18 = clock2x32ARB();
+    uvec2 c = _18;
+    uint64_t _20 = clockARB();
+    uint64_t d = _20;
 }
 
